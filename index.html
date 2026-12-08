@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title align="center">TÂN HỒNG – QUÊ HƯƠNG TÔI</title>
+  <meta name="description" content="Giới thiệu xã Tân Hồng, tỉnh Đồng Tháp và người thực hiện website.">
+  <!-- Font chữ: nếu không có mạng, trình duyệt tự dùng font dự phòng -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== THANH ĐIỀU HƯỚNG ===== -->
+<header class="nav" id="nav">
+  <a class="logo" href="#trangchu"><span class="logo-mark">🌾</span><span>Tân Hồng – Quê hương tôi</span></a>
+  <nav id="menu" aria-label="Menu chính">
+    <a href="#trangchu">Trang chủ</a>
+    <a href="#khampha">Khám phá</a>
+    <a href="#vanhoa">Văn hóa</a>
+    <a href="#amthuc">Ẩm thực</a>
+    <a href="#hinhanh">Hình ảnh</a>
+    <a href="#bansan">Về tôi</a>
+    <a href="#lienhe">Liên hệ</a>
+  </nav>
+  <button class="icon-btn" id="themeBtn" aria-label="Đổi giao diện sáng/tối">🌙</button>
+  <button class="icon-btn burger" id="burger" aria-label="Mở menu" aria-expanded="false">☰</button>
+</header>
+
+<main>
+<!-- ===== TRANG 1: TRANG CHỦ ===== -->
+<section class="hero" id="trangchu">
+  <div class="hero-inner">
+    <h1 align="center"> -TÂN HỒNG-<br>MIỀN QUÊ BIÊN GIỚI </h1>
+    <p class="slogan">“Tự hào quê hương – Lưu giữ những giá trị thân thương”</p>
+    <p>Nơi vùng biên phía Bắc tỉnh Đồng Tháp, một miền quê mới hình thành từ ba địa phương, mang trong mình nhịp sống bình dị của Nam Bộ.</p>
+    <a class="btn" href="#khampha">Khám phá quê hương</a>
+  </div>
+</section>
+
+<section class="stats reveal" aria-label="Số liệu nổi bật">
+  <div><b data-target="102.79" data-dec="2">102,79</b><span>km² diện tích</span></div>
+  <div><b data-target="40000" data-prefix="~">Khoảng 39,974</b><span>người dân</span></div>
+  <div><b data-target="12">12 </b><span>ấp</span></div>
+  <div><b data-target="3">3 </b><span>đơn vị hợp nhất: Thị trấn Sa Rài, Xã Bình Phú, Xã Tân Công Chí </span></div>
+</section>
+
+<section class="wrap reveal" id="tongquan">
+  <h2>Tổng quan</h2>
+  <p class="lead">Xã Tân Hồng là xã biên giới thuộc tỉnh Đồng Tháp, được thành lập ngày 01/07/2025 trên cơ sở sáp nhập thị trấn Sa Rài, xã Bình Phú và xã Tân Công Chí.</p>
+  <div class="grid3" id="anhNoiBat"></div>
+</section>
+
+<!-- ===== TRANG 2: KHÁM PHÁ QUÊ HƯƠNG ===== -->
+<section class="wrap alt reveal" id="khampha">
+  <h2>Khám phá quê hương</h2>
+
+  <h3>Vị trí địa lý</h3>
+  <p>Tân Hồng nằm ở khu vực biên giới phía Bắc tỉnh Đồng Tháp.</p>
+  <div class="grid4">
+    <div class="card"><h4>Phía Bắc</h4><p>Giáp tỉnh Prey Veng (Campuchia)</p></div>
+    <div class="card"><h4>Phía Đông</h4><p>Giáp xã Tân Hộ Cơ</p></div>
+    <div class="card"><h4>Phía Tây</h4><p>Giáp phường Hồng Ngự</p></div>
+    <div class="card"><h4>Phía Nam</h4><p>Giáp xã An Phước</p></div>
+  </div>
+
+  <h3>Quá trình hình thành</h3>
+  <ol class="timeline">
+    <li><b>01/07/2025</b> Xã Tân Hồng được thành lập từ việc sáp nhập thị trấn Sa Rài, xã Bình Phú và xã Tân Công Chí.</li>
+    <li><b>Năm 2026</b> Xã được sắp xếp lại, gồm 12 ấp.</li>
+    <li class="todo"><b> 12/06/2026 </b> Tân Hồng hoàn tất việc sắp xếp lại các đơn vị dưới xã, ổn định bộ máy hành chính với 12 ấp trực thuộc. </li>
+  </ol>
+
+  <h3>Địa hình và thiên nhiên</h3>
+  <p class="todo">nằm trong vùng trũng phù sa của Đồng Tháp Mười, có địa hình tương đối bằng phẳng, hệ thống sông rạch chằng chịt và đất đai màu mỡ</p>
+
+  <h3>Bản đồ</h3>
+  <div class="map">
+    <iframe title="Bản đồ Tân Hồng, Đồng Tháp" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=T%C3%A2n+H%E1%BB%93ng,+%C4%90%E1%BB%93ng+Th%C3%A1p&output=embed"></iframe>
+  </div>
+  <p><a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=T%C3%A2n+H%E1%BB%93ng,+%C4%90%E1%BB%93ng+Th%C3%A1p">Mở bản đồ trong ứng dụng Google Maps</a></p>
+
+  <h3>Khu vực hành chính</h3>
+  <p>Xã gồm 12 ấp. Trụ sở UBND xã đặt tại khu vực Sa Rài, số 249–323 Nguyễn Huệ.</p>
+  <div class="grid4" id="dsAp"></div>
+
+  <h3>Giao thông</h3>
+<p>Hệ thống giao thông trên địa bàn xã gồm các tuyến chính sau.</p>
+<div class="grid4">
+  <div class="card"><h4>ĐT841</h4><p>Tuyến giao thông đi qua địa bàn xã.</p></div>
+  <div class="card"><h4>Quốc lộ 30</h4><p>Trục giao thông chạy qua khu vực Sa Rài và Bình Phú cũ, nối trung tâm tỉnh với cửa khẩu quốc tế Dinh Bà.</p></div>
+  <div class="card"><h4>ĐT.842</h4><p>Tuyến tỉnh lộ trên địa bàn xã.</p></div>
+  <div class="card"><h4>ĐT.843</h4><p>Gồm cả nhánh quy hoạch ĐT.843B.</p></div>
+  <div class="card"><h4>Quốc lộ N1</h4><p>Tuyến kết nối liên vùng.</p></div>
+</div>
+      <div class="map">
+      <iframe title="Bản đồ giao thông Tân Hồng"
+        src="https://www.google.com/maps?q=Qu%E1%BB%91c+l%E1%BB%99+30+T%C3%A2n+H%E1%BB%93ng+%C4%90%E1%BB%93ng+Th%C3%A1p&output=embed"></iframe>
+      </div>
+<p class="todo">Thông tin lấy từ tìm kiếm trên mạng!.</p>
+</section>
+
+<!-- ===== TRANG 3: VĂN HÓA VÀ CON NGƯỜI ===== -->
+<section class="wrap reveal" id="vanhoa">
+  <h2>Văn hóa và con người</h2>
+  <p class="lead">Nơi lưu giữ nếp sống, câu chuyện và những giá trị của người dân Tân Hồng.</p>
+  <div class="grid3" id="dsVanHoa"></div>
+</section>
+
+<!-- ===== TRANG 4: ẨM THỰC VÀ ĐẶC SẢN ===== -->
+<section class="wrap alt reveal" id="amthuc">
+  <h2>Ẩm thực và đặc sản</h2>
+  <p>Chạm hoặc rê chuột vào thẻ để xem mô tả.</p>
+  <div class="grid3" id="dsAmThuc"></div>
+</section>
+
+<!-- ===== TRANG 5: ĐỊA ĐIỂM VÀ HÌNH ẢNH ===== -->
+<section class="wrap reveal" id="hinhanh">
+  <h2>Địa điểm và hình ảnh</h2>
+  <p>Nhấn vào ảnh để phóng to. Ảnh chưa có sẽ hiện khung “ảnh minh họa”.</p>
+  <div class="gallery" id="thuVien"></div>
+</section>
+
+<!-- ===== TRANG 6: GIỚI THIỆU BẢN THÂN ===== -->
+<section class="wrap alt reveal" id="bansan">
+  <h2>Giới thiệu bản thân</h2>
+  <div class="about">
+    <div class="avatar" id="avatar"></div>
+    <div>
+      <h3 id="tenToi">Sử Văn Hữu Thiện</h3>
+      <p class="todo">tôi là 1 chàng trai 17 tuổi với niềm đam mê công nghệ :)), thích động vật, dễ tính, hiền như cục đất, hơi tục, lớ ngớ thành boy phố, nói hơi nhiều nhma lúc xàm lúc vui,</p>
+      <ul class="ticks">
+        <li><b>Sở thích:</b> <span class="todo">chs gem,uống matcha đá xây, nói chuyện với bạn bè,.. </span></li>
+        <li><b>Tính cách:</b> <span class="todo">Vui tính, có hơi hài hước</span></li>
+        <li><b>Ước mơ:</b> <span class="todo">Trở thành Hokage</span></li>
+        <li><b>Điều mình yêu ở quê hương:</b> <span class="todo">Điều mình yêu ở quê hương không chỉ là cảnh đẹp thiên nhiên mà còn là những điều bình dị, thân thuộc trong cuộc sống hằng ngày. Đó là những cánh đồng lúa xanh mướt, dòng sông êm đềm, những con đường làng quen thuộc và bầu không khí trong lành. Mình yêu con người quê hương bởi sự chân chất, thật thà, thân thiện và luôn sẵn lòng giúp đỡ nhau. Mình cũng yêu những món ăn mang hương vị quê nhà, những phong tục truyền thống và những kỷ niệm tuổi thơ không thể nào quên. Đặc biệt, mình yêu quê hương vì đây là nơi mình sinh ra, lớn lên và lưu giữ biết bao tình cảm gia đình. Dù mai này có đi đâu, quê hương vẫn luôn là nơi thân thương nhất để mình nhớ về.</span></li>
+      </ul>
+      <p>Cảm ơn bạn đã ghé thăm Tân Hồng cùng mình.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRANG 7: LIÊN HỆ ===== -->
+<section class="wrap reveal" id="lienhe">
+  <h2>Liên hệ</h2>
+  <div class="contact">
+    <div>
+      <p><b>Email:</b> <span class="todo">huuthien220809@gmail.com</span></p>
+      <p><b>Điện thoại:</b> <span class="todo">0347564429</span></p>
+      <p><b>Facebook:</b> <span class="todo">Sử Thiện</span></p>
+      <p><b>Zalo:</b> <span class="todo">Hữu Thiện</span></p>
+    </div>
+    <form id="formLH" novalidate>
+      <label>Tên của bạn<input name="ten" type="text" autocomplete="name"></label>
+      <label>Email hoặc số điện thoại<input name="lh" type="text"></label>
+      <label>Lời nhắn<textarea name="nd" rows="4"></textarea></label>
+      <button class="btn" type="submit">Gửi lời nhắn</button>
+      <p id="kq" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>© 2026 Tân Hồng – Quê hương tôi</p>
+  <p>Được tạo 100% bằng điện thoại cùng với sự giúp đỡ của AI để tạo nên trang web!!!</p>
+</footer>
+
+<button id="toTop" class="to-top" aria-label="Về đầu trang">↑</button>
+
+<!-- Khung xem ảnh phóng to -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Đóng">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Ảnh trước">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Ảnh sau">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
