@@ -4,10 +4,10 @@
    ===================================================== */
 
 // Email nhận lời nhắn từ biểu mẫu (để trống thì chỉ hiện thông báo)
-const EMAIL_NHAN = "";
+const EMAIL_NHAN = "huuthien220809@gmail.com";
 
 // Tên bạn (hiện ở trang Về tôi). Để trống thì giữ chữ chờ bổ sung.
-const TEN_TOI = "";
+const TEN_TOI = "HuuThien";
 
 // Ảnh dự phòng (SVG) khi file ảnh trong thư mục images/ chưa có
 const ANH_DU_PHONG = "data:image/svg+xml;utf8," + encodeURIComponent(
@@ -21,33 +21,33 @@ const ANH_DU_PHONG = "data:image/svg+xml;utf8," + encodeURIComponent(
 
 // Ảnh nổi bật ở trang chủ: đặt file vào thư mục images/ với đúng tên
 const ANH_NOI_BAT = [
-  { src: "images/noibat1.jpg", mota: "Cảnh quê Tân Hồng" },
-  { src: "images/noibat2.jpg", mota: "Đồng ruộng" },
-  { src: "images/noibat3.jpg", mota: "Đời sống miền quê" }
+  { src: "images/noibat1.jpg", mota: "Vòng Xuyến-Thị trấn Sa Rài" },
+  { src: "images/noibat2.jpg", mota: "Cánh Đồng lúa xanh" },
+  { src: "images/noibat3.jpg", mota: "Chợ Tân Hồng" }
 ];
 
 // Thư viện ảnh (trang 5)
 const THU_VIEN = [
   { src: "images/anh1.jpg", mota: "Phong cảnh Tân Hồng" },
   { src: "images/anh2.jpg", mota: "Đường phố" },
-  { src: "images/anh3.jpg", mota: "Đồng quê" },
-  { src: "images/anh4.jpg", mota: "Thiên nhiên" },
-  { src: "images/anh5.jpg", mota: "Đời sống người dân" },
+  { src: "images/anh3.jpg", mota: "Một góc đường đê bao Tân Hồng " },
+  { src: "images/anh4.jpg", mota: "Phong cảnh thị trấn Sa Rài" },
+  { src: "images/anh5.jpg", mota: "Đồng lúa xanh- xã Bìng Phú cũ" },
   { src: "images/anh6.jpg", mota: "Hoàng hôn miền quê" }
 ];
 
 // Văn hóa & con người (trang 3) – chưa có dữ liệu thật nên để chờ bổ sung
 const VAN_HOA = [
-  { tieude: "Đời sống người dân", noidung: "Khu vực trung tâm xã (thị trấn Sa Rài cũ) là đầu mối kinh tế, dịch vụ nhộn nhịp với các khu chợ truyền thống bày bán đa dạng nông sản, thủy sản địa phương. Nhờ có đường biên giới dài 6,7 km giáp Campuchia, hoạt động mua bán, trao đổi hàng hóa và tiểu thủ công nghiệp (làm bánh tráng, may mặc, cơ khí) diễn ra sôi nổi, tạo việc làm ổn định cho người dân.", src: "images/vanhoa1.jpg"},
-  { tieude: "Sinh hoạt cộng đồng", noidung: "[Chờ bổ sung]", src: "images/vanhoa2.jpg" },
-  { tieude: "Câu chuyện & giá trị truyền thống", noidung: "[Chờ bổ sung]", src: "images/vanhoa3.jpg" }
+  { tieude: "Đời sống người dân", noidung: "Khu vực trung tâm xã (thị trấn Sa Rài cũ) là đầu mối kinh tế, dịch vụ nhộn nhịp với các khu chợ truyền thống bày bán đa dạng nông sản, thủy sản địa phương. Nhờ có đường biên giới dài 6,7 km giáp Campuchia, hoạt động mua bán, trao đổi hàng hóa diễn ra sôi nổi, tạo việc làm ổn định cho người dân.", src: "images/vanhoa1.jpg"},
+  { tieude: "Sinh hoạt cộng đồng", noidung: "Các hoạt động sinh hoạt cộng đồng thường diễn ra tại nhà văn hóa, hội quán và các khu dân cư, bao gồm họp mặt, giao lưu văn nghệ, thể dục thể thao, các phong trào thanh niên và hoạt động thiện nguyện. Bên cạnh đó, người dân còn cùng nhau tham gia vệ sinh môi trường, xây dựng nông thôn mới, giúp đỡ những gia đình có hoàn cảnh khó khăn và tổ chức các hoạt động vào dịp lễ, Tết.", src: "images/vanhoa2.jpg" },
+  { tieude: "Câu chuyện & giá trị truyền thống", noidung: "Là vùng đất biên giới đậm nghĩa tình xứ sen với lối sống mộc mạc, hiếu khách. Bà con nơi đây luôn gìn giữ đạo lý hiếu nghĩa, sự gắn kết cộng đồng qua lời ca đời thường và Tân Hồng Hội Quán, cùng ý chí cần cù, đồng lòng xây dựng quê hương ngày càng đổi mới.", src: "images/vanhoa3.jpg" }
 ];
 
 // Ẩm thực (trang 4) – điền tên món khi có thông tin đáng tin cậy
 const AM_THUC = [
-  { ten: "Món đặc trưng 1", mota: "[Chờ bổ sung] Mô tả món ăn.", src: "images/amthuc1.jpg" },
-  { ten: "Món đặc trưng 2", mota: "[Chờ bổ sung] Mô tả món ăn.", src: "images/amthuc2.jpg" },
-  { ten: "Đặc sản địa phương", mota: "[Chờ bổ sung] Mô tả đặc sản.", src: "images/amthuc3.jpg" }
+  { ten: "Cá lóc nướng trui", mota: "là món ăn dân dã đặc trưng của miền Tây Nam Bộ. Cá lóc tươi được làm sạch sơ, xiên que và nướng trực tiếp trên rơm hoặc than cho đến khi chín thơm. Cá có thịt ngọt, mềm, thường ăn kèm rau sống, bánh tráng và nước mắm me, tạo nên hương vị đậm đà", src: "images/amthuc1.jpg" },
+  { ten: "Canh chua cá lóc đồng", mota: "Là món ăn dân dã trong bữa cơm người dân xã Tân Hồng. Với nguyên liệu là cá lóc đồng kết hợp cùng me chua và các loại rau, món ăn mang vị chua thanh, ngọt dịu, thể hiện nét mộc mạc trong ẩm thực quê hương.", src: "images/amthuc2.jpg" },
+  { ten: "Khô cá lóc đồng", mota: "Là món ăn dân dã được chế biến từ cá lóc đồng tươi ngon, qua quá trình làm sạch, tẩm ướp gia vị và phơi khô. Thành phẩm cá có vị đậm đà, thịt dai ngon, thường được nướng, hấp hoặc chiên để thưởng thức.", src: "images/amthuc3.jpg" }
 ];
 
 // Tên 12 ấp: điền tên thật vào đây, không để đoán. Để "" thì hiện chờ bổ sung.
@@ -73,11 +73,17 @@ function taoAnh(src, mota) {
 }
 
 // Tạo khung ảnh (có nhãn "ảnh minh họa" nếu là ảnh dự phòng)
-function taoKhungAnh(src, mota) {
+function taoKhungAnh(src, mota, chuThich) {
   const pic = document.createElement("div");
   pic.className = "pic";
   const img = taoAnh(src, mota);
   pic.appendChild(img);
+  // Hiện chú thích dưới ảnh (chỉ khi chuThich = true)
+  if (chuThich && mota) {
+    const c = document.createElement("span");
+    c.className = "cap"; c.textContent = mota;
+    pic.appendChild(c);
+  }
   img.addEventListener("error", () => {
     const t = document.createElement("span");
     t.className = "tag"; t.textContent = "Ảnh minh họa";
@@ -90,7 +96,7 @@ function taoKhungAnh(src, mota) {
    Phần 3: DỰNG NỘI DUNG
    ===================================================== */
 // Ảnh nổi bật trang chủ
-ANH_NOI_BAT.forEach((a) => $("anhNoiBat").appendChild(taoKhungAnh(a.src, a.mota)));
+ANH_NOI_BAT.forEach((a) => $("anhNoiBat").appendChild(taoKhungAnh(a.src, a.mota, true)));;
 
 // 12 ấp
 DANH_SACH_AP.forEach((ten) => {
